@@ -1,1 +1,2 @@
 # Welcome to the HandWaves support page!
+You can find tutorials and documentation for our application on this website. If something is not available, create a new issue [here](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/issues) and we'll strive to provide a prompt response.
