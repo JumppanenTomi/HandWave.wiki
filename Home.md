@@ -1,5 +1,7 @@
-# Welcome to the HandWaves support page!
-You can find tutorials and documentation for our application on this website. If something is not available, create a new issue [here](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/issues) and we'll strive to provide a prompt response.
+<div>
+<img src="https://raw.githubusercontent.com/JumppanenTomi/presentation-tool-with-hand-gestures/master/src/assets/handwave-logo.svg" alt="logo" width="500"/>
+<br/><br/>
+<div>
 
 1. [What Is HandWave?](https://github.com/Netflix/Hystrix/wiki#what)
 2. [What Is HandWaveFor?](https://github.com/Netflix/Hystrix/wiki#purpose)
@@ -22,3 +24,8 @@ HandWave is designed to do the following:
 - Screens or applications selection to implement movements.
 - Screen recording and saving to local drive.
 - Supporting near real-time monitoring, recording, and operational control.
+
+
+
+
+You can find tutorials and documentation for our application on this website. If something is not available, create a new issue [here](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/issues) and we'll strive to provide a prompt response.
