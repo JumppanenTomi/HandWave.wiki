@@ -7,6 +7,8 @@
 2. [What Is HandWaveFor?](https://github.com/Netflix/Hystrix/wiki#purpose)
 4. [What Technologies Underlie HandWave?](https://github.com/Netflix/Hystrix/wiki#principles)
 5. [How Does HandWave Accomplish Its Goals?](https://github.com/Netflix/Hystrix/wiki#how)
+6. [Authors](https://github.com/Netflix/Hystrix/wiki#how)
+7. [Licenses and Issues](https://github.com/Netflix/Hystrix/wiki#how)
 
 ## What Is HandWave?
 In the rapidly evolving landscape of AI and Machine Learning, innovation is inevitable. HandWave represents a cutting-edge application that harnesses the power of hand gestures and facial recognition to enable computer control. Utilizing camera-based gesture and facial detection, HandWave simplifies computer interaction, particularly in remote presentation scenarios, serving as a versatile tool that enhances accessibility and boosts productivity.
@@ -39,5 +41,11 @@ HandWave operates by:
 - Employing nut.js as a versatile source for comprehensive desktop automation, including functionalities like mouse manipulation, keyboard input, and screen recognition.
 - Utilizing Sequelize and SQLite3 to manage the database and persist custom gestures with associated keystrokes.
 
+## Authors
+- Tomi Jumppanen
+- Roope Laine
+- Anton Tugushi
+- Dat Pham
 
-You can find tutorials and documentation for our application on this website. If something is not available, create a new issue [here](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/issues) and we'll strive to provide a prompt response.
+## Licenses and Issues
+Tutorials and documentation for our application are accessible on this wiki website. If you encounter any missing information, please create a new issue [here](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/issues), and our team is committed to offering a timely resolution. Your feedback is valued and helps us improve our service.
