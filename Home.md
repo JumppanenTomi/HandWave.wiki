@@ -5,8 +5,7 @@
 
 1. [What Is HandWave?](https://github.com/Netflix/Hystrix/wiki#what)
 2. [What Is HandWaveFor?](https://github.com/Netflix/Hystrix/wiki#purpose)
-3. [What Problem Does HandWave Solve?](https://github.com/Netflix/Hystrix/wiki#problem)
-4. [What Design Principles Underlie HandWave?](https://github.com/Netflix/Hystrix/wiki#principles)
+4. [What Technologies Underlie HandWave?](https://github.com/Netflix/Hystrix/wiki#principles)
 5. [How Does HandWave Accomplish Its Goals?](https://github.com/Netflix/Hystrix/wiki#how)
 
 ## What Is HandWave?
@@ -26,6 +25,19 @@ HandWave is designed to do the following:
 - Supporting near real-time monitoring, recording, and operational control.
 
 
+## What Technologies Underlie HandWave?
+HandWave consists of:
+- **Front-end**: React, TypeScript, Vite, Google Mediapipe
+- **Back-end**: Electron, Sequelize, SQLite3, nut-js
+
+## How Does HandWave Accomplish Its Goals?
+HandWave operates by:
+- Leveraging the HaGRID Dataset, an invaluable resource for the development of hand gesture recognition systems.
+- Incorporating Google Mediapipe solutions, such as the Hand Gesture Recognizer and Face Landmarking, to effectively detect and interpret gestures and facial features.
+- Implementing Typescript as the primary programming language within the project, with Vite as the module bundler.
+- Using Electron.js to ensure cross-platform compatibility across various operating systems (Windows, Linux, Mac).
+- Employing nut.js as a versatile source for comprehensive desktop automation, including functionalities like mouse manipulation, keyboard input, and screen recognition.
+- Utilizing Sequelize and SQLite3 to manage the database and persist custom gestures with associated keystrokes.
 
 
 You can find tutorials and documentation for our application on this website. If something is not available, create a new issue [here](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/issues) and we'll strive to provide a prompt response.
