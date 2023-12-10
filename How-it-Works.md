@@ -1,10 +1,10 @@
 ##  Contents
-1. [Rules](https://github.com/Netflix/Hystrix/wiki/How-it-Works#Flow)
-2. [Hand LandMarking](https://github.com/Netflix/Hystrix/wiki/How-it-Works#SequenceDiagram)
-3. [Processing Settings](https://github.com/Netflix/Hystrix/wiki/How-it-Works#CircuitBreaker)
-4. [Select Source](https://github.com/Netflix/Hystrix/wiki/How-it-Works#Isolation)
-5. [Minimize](https://github.com/Netflix/Hystrix/wiki/How-it-Works#Threads)
-6. [Start Recording](https://github.com/Netflix/Hystrix/wiki/How-it-Works#RequestCollapsing)
+1. [Rules](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/wiki/How-it-Works#rules)
+2. [Hand LandMarking](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/wiki/How-it-Works#hand-landmarking)
+3. [Processing Settings](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/wiki/How-it-Works#processing-settings)
+4. [Select Source](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/wiki/How-it-Works#select-source)
+5. [Minimize](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/wiki/How-it-Works#minimize)
+6. [Start Recording](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/wiki/How-it-Works#start-recording)
 
 Upon opening HandWave's main screen, it appears as follows:
 
