@@ -1,7 +1,7 @@
 ## Contents
-1. [Getting Binaries](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/wiki/_new#getting-the-app)
-2. [Installing dependencies](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/wiki/_new#installing-dependencies)
-3. [Building](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/wiki/_new#building)
+1. [Getting Binaries](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/wiki/Getting-Started#getting-the-app)
+2. [Installing dependencies](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/wiki/Getting-Started#installing-dependencies)
+3. [Building](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/wiki/Getting-Started#building)
 
 ## Getting the app
 The application is available on Github via this [link](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures). Always use the `master` branch for up-to-date version of the application.
