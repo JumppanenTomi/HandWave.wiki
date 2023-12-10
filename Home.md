@@ -3,12 +3,12 @@
 <br/><br/>
 <div>
 
-1. [What Is HandWave?](https://github.com/Netflix/Hystrix/wiki#what)
-2. [What Is HandWaveFor?](https://github.com/Netflix/Hystrix/wiki#purpose)
-4. [What Technologies Underlie HandWave?](https://github.com/Netflix/Hystrix/wiki#principles)
-5. [How Does HandWave Accomplish Its Goals?](https://github.com/Netflix/Hystrix/wiki#how)
-6. [Authors](https://github.com/Netflix/Hystrix/wiki#how)
-7. [Licenses and Issues](https://github.com/Netflix/Hystrix/wiki#how)
+1. [What Is HandWave?](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/wiki#what-is-handwave)
+2. [What Is HandWaveFor?](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/wiki#what-is-handwave-for)
+4. [What Technologies Underlie HandWave?](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/wiki#what-technologies-underlie-handwave)
+5. [How Does HandWave Accomplish Its Goals?](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/wiki#how-does-handwave-accomplish-its-goals)
+6. [Authors](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/wiki#authors)
+7. [Licenses and Issues](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/wiki#licenses-and-issues)
 
 ## What Is HandWave?
 In the rapidly evolving landscape of AI and Machine Learning, innovation is inevitable. HandWave represents a cutting-edge application that harnesses the power of hand gestures and facial recognition to enable computer control. Utilizing camera-based gesture and facial detection, HandWave simplifies computer interaction, particularly in remote presentation scenarios, serving as a versatile tool that enhances accessibility and boosts productivity.
