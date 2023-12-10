@@ -1,2 +1,24 @@
 # Welcome to the HandWaves support page!
 You can find tutorials and documentation for our application on this website. If something is not available, create a new issue [here](https://github.com/JumppanenTomi/presentation-tool-with-hand-gestures/issues) and we'll strive to provide a prompt response.
+
+1. [What Is HandWave?](https://github.com/Netflix/Hystrix/wiki#what)
+2. [What Is HandWaveFor?](https://github.com/Netflix/Hystrix/wiki#purpose)
+3. [What Problem Does HandWave Solve?](https://github.com/Netflix/Hystrix/wiki#problem)
+4. [What Design Principles Underlie HandWave?](https://github.com/Netflix/Hystrix/wiki#principles)
+5. [How Does HandWave Accomplish Its Goals?](https://github.com/Netflix/Hystrix/wiki#how)
+
+## What Is HandWave?
+In the rapidly evolving landscape of AI and Machine Learning, innovation is inevitable. HandWave represents a cutting-edge application that harnesses the power of hand gestures and facial recognition to enable computer control. Utilizing camera-based gesture and facial detection, HandWave simplifies computer interaction, particularly in remote presentation scenarios, serving as a versatile tool that enhances accessibility and boosts productivity.
+
+**History of HandWave**
+
+HandWave traces its roots back to the original idea of remote presentation control, using Hand Gesture Recognition library of Google MediaPipe. Initially developed by a team of four Metropolia students in 2023, this project has continually evolved and expanded its capabilities. Over time, it has integrated additional libraries and features, aiming to deliver both convenience and pioneering solutions for future endeavors.
+
+## What Is HandWave For?
+HandWave is designed to do the following:
+
+- Transform hand movements into intuitive commands to navigate the computer.
+- Track face landmarking to prevent unintentional keystrokes.
+- Screens or applications selection to implement movements.
+- Screen recording and saving to local drive.
+- Supporting near real-time monitoring, recording, and operational control.
