@@ -42,7 +42,8 @@ For left-clicking, bring your thumb to the middle of the hand.
 
 ## Processing Settings
 ### Use camera overlay
-[To be filled]
+This functionality does precisely what its name suggests. It generates a mesh on your face upon detection and overlays a skeleton on your hands. Primarily intended for aiding users in troubleshooting application issues, it also serves as a display corresponding to reactions/icons that overlays on the user's camera feed. This enhances visibility and transparency when demonstrating gestures, thereby improving user experience beyond debugging purposes.
+
 ### Face detection settings
 This feature prevents unintended keystrokes and mouse movements by recognizing the person's face. Only the recognized person can execute gestures and remotely command the computer.
 
