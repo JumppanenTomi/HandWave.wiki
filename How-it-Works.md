@@ -34,11 +34,11 @@ In multi-action rules, the delay action is used to prevent confusion or overlap 
 Once configured, click "Save changes" to store the data in the database.
 
 ## Hand Landmarking
-Hand landmarking enables mouse control without prior setup. Use the "L" handsign in front of the camera, as illustrated below, to control and click your mouse:
+Hand landmarking enables mouse control without prior setup. Use the "L" handsign in front of the camera, as illustrated below, to control and move the mouse:
 
 <img src="https://raw.githubusercontent.com/JumppanenTomi/presentation-tool-with-hand-gestures/master/src/assets/wiki/l-hand-sign.jpg" alt="l-hand-sign" width="200"/>
 
-For left-clicking, pull your thumbs fowards.
+For left-clicking, bring your thumb to the middle of the hand.
 
 ## Processing Settings
 ### Use camera overlay
